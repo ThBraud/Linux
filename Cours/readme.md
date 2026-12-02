@@ -8,9 +8,9 @@ Ce dépôt GitHub regroupe les différents travaux pratiques, projets et exercic
 
 Chaque dossier correspond à une année de formation :
 
-- **B1** : Travaux réalisés en première année.
-- **B2** : Travaux réalisés en deuxième année.
-- **B3** : Travaux réalisés en troisième année.
+- **B1** : Travaux et cours réalisés en première année.
+- **B2** : Travaux et cours réalisés en deuxième année.
+- **B3** : Travaux et cours réalisés en troisième année.
 
 Vous pourrez retrouver dans chaque dossier les différents projets et travaux effectués durant l'année correspondante.
 
